@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login Page</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f0f0f0;
+      }
+
+      .container {
+        background-color: #fff;
+        border-radius: 5px;
+        padding: 30px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        margin: 100px auto; /* Center the container horizontally */
+        width: 400px; /* Set a width for the container */
+        text-align: center; /* Center form elements horizontally */
+      }
+
+      h1 {
+        margin-bottom: 20px;
+      }
+
+      .middle {
+        margin: 20px 0;
+        color: #888;
+      }
+
+      form {
+        display: flex; /* Arrange form elements in a row */
+        flex-direction: column; /* Stack form elements vertically */
+      }
+
+      label {
+        display: block;
+        margin-bottom: 5px;
+      }
+
+      input[type="text"],
+      input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+        margin-bottom: 15px;
+      }
+
+      button[type="submit"] {
+        background-color: #4caf50; /* Green */
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 3px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Login</h1>
+      <div class="middle">
+        <img src="bus.png" alt="Company Logo" width="100" />
+        <p>Welcome back! Please sign in to your account.</p>
+      </div>
+      <form action="login_script.php" method="post">
+        <label for="username">Username:</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Enter your username"
+          required
+        />
+        <label for="password">Password:</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Enter your password"
+          required
+        />
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </body>
+</html>
